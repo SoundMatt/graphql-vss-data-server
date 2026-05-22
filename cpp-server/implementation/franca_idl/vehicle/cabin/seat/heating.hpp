@@ -33,7 +33,7 @@ void fromHeatingToSeatHeatingLevelImplementation(
 				v1_org_genivi_vehicle_playground_PlaygroundProxy_1__SeatHeatingLevelAttribute>()
 			->getValue()
 			.value;
-	std::vector<uint8_t> seatHeatingLevel;
+	std::vector<uint8_t> seatHeatingLevel(8);
 
 	for (int i = 0; i < 8; i++)
 	{
@@ -57,7 +57,7 @@ void fromHeatingToSeatHeatingStatusImplementation(
 				v1_org_genivi_vehicle_playground_PlaygroundProxy_1__SeatHeatingStatusAttribute>()
 			->getValue()
 			.value;
-	std::vector<bool> seatHeatingStatus;
+	std::vector<bool> seatHeatingStatus(8);
 	for (int i = 0; i < 8; i++)
 	{
 		seatHeatingStatus[i] = lockedHeatingStatus[i];
