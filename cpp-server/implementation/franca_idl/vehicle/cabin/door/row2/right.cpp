@@ -23,5 +23,5 @@ bool fromDoorsOpeningStatusToIsOpen(const DoorsStatus& doorsStatus)
     return doorsStatus.getRearRight();
 }
 
-} // namespace Vehicle_Cabin_Door_Row1_Left
+} // namespace Vehicle_Cabin_Door_Row2_Right
 } // namespace implementation

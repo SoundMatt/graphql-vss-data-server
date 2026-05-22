@@ -53,7 +53,7 @@ void fromIsOpenToChangeDoorsState(
     proxy->changeDoorsState(carDoorsCommand, status, info);
     if (status != CommonAPI::CallStatus::SUCCESS)
     {
-        throw std::runtime_error("Error while fetching for Vehicle_Cabin_Door_Row1_Left"
+        throw std::runtime_error("Error while fetching for Vehicle_Cabin_Door_Row2_Right"
                                  "value");
     }
 }
